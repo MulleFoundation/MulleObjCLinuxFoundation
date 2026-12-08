@@ -32,6 +32,6 @@
       "src/_MulleGMTTimeZone+Linux.m"
    ],
    "dependencies" : {
-      "OS-Split/MulleObjCPosixFoundation": "*"
+      "MulleFoundation/MulleObjCPosixFoundation": "*"
    }
 }
