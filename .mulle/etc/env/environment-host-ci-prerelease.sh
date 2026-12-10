@@ -17,6 +17,24 @@ export MULLE_OBJC_BRANCH="prerelease"
 
 
 #
+# MulleObjCBundleFoundation nodetype: ${MULLE_OBJC_BUNDLE_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCBundleFoundation url: ${MULLE_OBJC_BUNDLE_FOUNDATION_URL:-https://github.com/MulleFoundation/MulleObjCBundleFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_URL="https://github.com/MulleFoundation/MulleObjCBundleFoundation.git"
+
+
+#
+# MulleObjCBundleFoundation branch: ${MULLE_OBJC_BUNDLE_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_BRANCH="prerelease"
+
+
+#
 # MulleObjCContainerFoundation nodetype: ${MULLE_OBJC_CONTAINER_FOUNDATION_NODETYPE:-tar}
 #
 export MULLE_OBJC_CONTAINER_FOUNDATION_NODETYPE="git"
@@ -68,6 +86,24 @@ export MULLE_OBJC_PLIST_FOUNDATION_URL="https://github.com/MulleFoundation/Mulle
 # MulleObjCPlistFoundation branch: ${MULLE_OBJC_PLIST_FOUNDATION_BRANCH}
 #
 export MULLE_OBJC_PLIST_FOUNDATION_BRANCH="prerelease"
+
+
+#
+# MulleObjCPosixFoundation nodetype: ${MULLE_OBJC_POSIX_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_POSIX_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCPosixFoundation url: ${MULLE_OBJC_POSIX_FOUNDATION_URL:-https://github.com/MulleFoundation/MulleObjCPosixFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_POSIX_FOUNDATION_URL="https://github.com/MulleFoundation/MulleObjCPosixFoundation.git"
+
+
+#
+# MulleObjCPosixFoundation branch: ${MULLE_OBJC_POSIX_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_POSIX_FOUNDATION_BRANCH="prerelease"
 
 
 #
@@ -125,24 +161,6 @@ export MULLE_OBJC_VALUE_FOUNDATION_BRANCH="prerelease"
 
 
 #
-# libbacktrace nodetype: ${LIBBACKTRACE_NODETYPE:-tar}
-#
-export LIBBACKTRACE_NODETYPE="git"
-
-
-#
-# libbacktrace url: ${LIBBACKTRACE_URL:-https://github.com/mulle-core/libbacktrace/archive/${MULLE_TAG}.tar.gz}
-#
-export LIBBACKTRACE_URL="https://github.com/mulle-core/libbacktrace.git"
-
-
-#
-# libbacktrace branch: ${LIBBACKTRACE_BRANCH}
-#
-export LIBBACKTRACE_BRANCH="prerelease"
-
-
-#
 # mulle-allocator nodetype: ${MULLE__ALLOCATOR_NODETYPE:-tar}
 #
 export MULLE__ALLOCATOR_NODETYPE="git"
@@ -158,24 +176,6 @@ export MULLE__ALLOCATOR_URL="https://github.com/mulle-c/mulle-allocator.git"
 # mulle-allocator branch: ${MULLE__ALLOCATOR_BRANCH}
 #
 export MULLE__ALLOCATOR_BRANCH="prerelease"
-
-
-#
-# mulle-c11 nodetype: ${MULLE__C11_NODETYPE:-tar}
-#
-export MULLE__C11_NODETYPE="git"
-
-
-#
-# mulle-c11 url: ${MULLE__C11_URL:-https://github.com/mulle-c/mulle-c11/archive/${MULLE_TAG}.tar.gz}
-#
-export MULLE__C11_URL="https://github.com/mulle-c/mulle-c11.git"
-
-
-#
-# mulle-c11 branch: ${MULLE__C11_BRANCH}
-#
-export MULLE__C11_BRANCH="prerelease"
 
 
 #
