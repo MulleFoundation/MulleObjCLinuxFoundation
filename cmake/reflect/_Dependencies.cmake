@@ -27,7 +27,7 @@ else()
 endif()
 
 #
-# Generated from sourcetree: 722026A8-7F58-475F-880E-AAF5A94655DA;MulleObjCPosixFoundation;no-singlephase;
+# Generated from sourcetree: 722026A8-7F58-475F-880E-AAF5A94655DA;MulleObjCPosixFoundation;no-require-link,no-singlephase;
 # Disable with : `mulle-sourcetree mark MulleObjCPosixFoundation no-link`
 # Disable for this platform: `mulle-sourcetree mark MulleObjCPosixFoundation no-cmake-platform-${MULLE_UNAME}`
 # Disable for a sdk: `mulle-sourcetree mark MulleObjCPosixFoundation no-cmake-sdk-<name>`
@@ -127,11 +127,7 @@ else()
             endforeach()
          endif()
    else()
-      # Disable with: `mulle-sourcetree mark MulleObjCPosixFoundation no-require-link`
-      message( SEND_ERROR "MULLE_OBJC_POSIX_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCPosixFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
-${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCPosixFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
-${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCPosixFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
-${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCPosixFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
-MulleObjCPosixFoundation")
+      # Enable with: `mulle-sourcetree mark MulleObjCPosixFoundation require-link`
+      message( STATUS "MULLE_OBJC_POSIX_FOUNDATION_LIBRARY is missing but it is marked as \"no-require-link\"")
    endif()
 endif()
